@@ -20,9 +20,7 @@ class _homeState extends State<home> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Colors.white,
       appBar: AppBar(
-        backgroundColor: Colors.white,
         elevation: 0,
         leading: const Icon(Icons.search, color: Colors.black),
         title: const Text("Home", style: TextStyle(color: Colors.black, fontWeight: FontWeight.bold)),
@@ -134,7 +132,6 @@ class _homeState extends State<home> {
               margin: const EdgeInsets.symmetric(horizontal: 0),
               padding: const EdgeInsets.all(20),
               decoration: BoxDecoration(
-                color: const Color(0xFFF2F2F7),
                 borderRadius: BorderRadius.circular(20),
               ),
               child: Row(
